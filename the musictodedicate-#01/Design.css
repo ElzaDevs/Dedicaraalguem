@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: 'Press Start 2P', cursive;
+  overflow: hidden;
+display:flex;
+justify-content:center;
+align-items: center;
+height: 100vh;
+}
+
+
+/* 🌸 GIF FUNDO */
+#stars {
+  position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+z-index: -2;
+background: radial-gradient(circle at centes, #ffffff,#ffffff);
+background-color: #1A1F3C;
+}
+
+/* 💗 PLAYER */
+.player {
+  position: relative;
+  z-index: 2;
+
+  background: rgba(250, 183, 249, 0.85);
+  padding: 20px;
+  border-radius: 20px;
+
+  width: 300px;
+  text-align: center;
+backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.6);
+}
+
+/* capa */
+img {
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+animation: girar 6s linear infinite;
+}
+
+/*Capa animação*/
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+    transform: rotate(360deg);
+  }
+}
+
+/*parar animação ao pausar*/
+.pausado img {
+  animation-play-state: paused;
+}
+
+
+/* botões pixel */
+button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #f9a8d4;
+  color: white;
+  cursor: pointer;
+
+  font-family: 'Press Start 2P';
+  font-size: 10px;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #f472b6;
+  transform: scale(1.1);
+}
+
+/* barra */
+.progress {
+  width: 100%;
+  height: 6px;
+  background: #e35fb9;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+#progressBar {
+  height: 6px;
+  width: 0%;
+  background: #f472b6;
+  border-radius: 10px;
+}
+
+/* 💬 LETRA GRANDE */
+#lyrics {
+  position: fixed;
+  bottom: 60px;
+  width: 100%;
+  text-align: center;
+
+  font-size: 14px;
+  color: white;
+
+  text-shadow: 0 0 10px black;
+
+  opacity: 0;
+  transition: 0.5s;
+}
